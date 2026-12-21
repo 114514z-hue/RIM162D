@@ -1,0 +1,17 @@
+#Range: 0.0 ~ 2048.0
+damage = 200.0
+#Range: 1.0 ~ 8.0
+speed = 3.8
+#Range: 0.0 ~ 16.0
+coreRadius = 2.0
+#Range: 0.5 ~ 16.0
+radius = 6.0
+#Range: 8 ~ 320
+scanRadius = 256
+hostiles = true
+endermen = true
+moddedMobs = true
+surfaceOnly = true
+include = []
+exclude = []
+

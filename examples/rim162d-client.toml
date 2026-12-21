@@ -1,0 +1,3 @@
+#Allowed Values: LOW, MEDIUM, HIGH
+particles = "MEDIUM"
+

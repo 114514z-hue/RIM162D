@@ -1,0 +1,3 @@
+> Task :clean
+> Task :reobfJar
+BUILD SUCCESSFUL in 34s

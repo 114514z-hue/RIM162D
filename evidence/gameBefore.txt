@@ -1,0 +1,4 @@
+[22:32:48] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 31.0.101.5333, Intel
+[22:33:01] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
+RIM162D benchmark draws=370 verticesPerStation=29056 avgUs=2925.1643054054057 fps=94
+BUILD SUCCESSFUL in 1m 8s

@@ -1,0 +1,10 @@
+[22:52:38] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
+RIM162D blocked test state=2 aim=false blocked=true id=true nearby=2 owner=null
+RIM162D cycle [38, 58, 78, 98, 118, 138, 158, 178] full=338 mob=200.0 pet=20.0
+RIM162D 24 stations initial scan ms=3.0183
+RIM162D indoor placed=true hostile=true moddedLiving=true ammo=6 tilt=-7.1874566
+RIM162D overhead tilt=89.0 ammo=5
+RIM162D check range=256 pos=BlockPos{x=4, y=200, z=8} goal=(212.5, 204.5, 8.5) id=true reachable=true state=5 ammo=5 alive=true
+RIM162D direct 208 blocks hit=true ammo=4 tilt=0.9970839
+[22:52:48] [Server thread/INFO] [minecraft/GameTestServer]: All 1 required tests passed :)
+BUILD SUCCESSFUL in 36s

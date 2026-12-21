@@ -1,0 +1,1 @@
+{"launch":{"sounds":[{"name":"rim162d:launch","attenuation_distance":88}],"subtitle":"subtitles.rim162d.launch"},"pass":{"sounds":[{"name":"rim162d:pass","attenuation_distance":43}]},"burst":{"sounds":[{"name":"rim162d:burst","attenuation_distance":86}]},"drive":{"sounds":[{"name":"rim162d:drive","attenuation_distance":29}]}}

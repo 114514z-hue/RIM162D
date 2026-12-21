@@ -1,0 +1,38 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    dependencies { classpath 'net.minecraftforge.gradle:ForgeGradle:6.0.54' }
+}
+apply plugin: 'net.minecraftforge.gradle'
+version = '2.2.0'
+group = 'dev.rim162d'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+def qa = project.hasProperty('qa')
+if (qa) {
+    sourceSets.main.java.srcDir 'src/qa/java'
+    sourceSets.main.resources.srcDir 'src/qa/resources'
+}
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory file('run-' + name + (project.findProperty('scene') ?: ''))
+            property 'forge.logging.console.level', 'info'
+            mods { rim162d { source sourceSets.main } }
+        }
+        client { args '--width', '1280', '--height', '800' }
+        server { args '--nogui' }
+        gameTestServer { property 'forge.enabledGameTestNamespaces', 'rim162d' }
+    }
+}
+dependencies { minecraft "net.minecraftforge:forge:1.20.1-${findProperty('forgeVersion') ?: '47.2.0'}" }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar {
+    enabled = !qa
+    manifest { attributes 'Implementation-Version': project.version }
+    finalizedBy 'reobfJar'
+}
+

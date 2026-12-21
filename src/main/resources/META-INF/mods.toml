@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="CC BY-NC-SA 4.0"
+[[mods]]
+modId="rim162d"
+version="2.2.0"
+displayName="RIM162D"
+authors="Lorenzo Oliver Ellis"
+description="MK 29 eight-cell mount with automatic scanning / 八联装自动扫描防御设施"
+[[dependencies.rim162d]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.rim162d]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
